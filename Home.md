@@ -1,1 +1,1 @@
-Welcome to the AdventureBot wiki!
+- [О том, как работают статы](О-статах)
